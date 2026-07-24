@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PZLiveMap", "src\PZLiveMap\PZLiveMap.csproj", "{CA742FA8-CB3C-4582-9E68-8937B24BEC8D}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "PZLiveMap.Agent", "native\PZLiveMap.Agent\PZLiveMap.Agent.vcxproj", "{8D305493-A7F3-4323-9418-A0D04142EB9D}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "PZLiveMap.Loader", "native\PZLiveMap.Loader\PZLiveMap.Loader.vcxproj", "{7438DD04-012B-4F93-9D56-A11227922055}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA742FA8-CB3C-4582-9E68-8937B24BEC8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA742FA8-CB3C-4582-9E68-8937B24BEC8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA742FA8-CB3C-4582-9E68-8937B24BEC8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA742FA8-CB3C-4582-9E68-8937B24BEC8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D305493-A7F3-4323-9418-A0D04142EB9D}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{8D305493-A7F3-4323-9418-A0D04142EB9D}.Debug|Any CPU.Build.0 = Debug|x64
+		{8D305493-A7F3-4323-9418-A0D04142EB9D}.Release|Any CPU.ActiveCfg = Release|x64
+		{8D305493-A7F3-4323-9418-A0D04142EB9D}.Release|Any CPU.Build.0 = Release|x64
+		{7438DD04-012B-4F93-9D56-A11227922055}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{7438DD04-012B-4F93-9D56-A11227922055}.Debug|Any CPU.Build.0 = Debug|x64
+		{7438DD04-012B-4F93-9D56-A11227922055}.Release|Any CPU.ActiveCfg = Release|x64
+		{7438DD04-012B-4F93-9D56-A11227922055}.Release|Any CPU.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

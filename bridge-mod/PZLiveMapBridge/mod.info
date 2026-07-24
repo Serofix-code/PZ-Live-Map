@@ -1,0 +1,5 @@
+name=PZ Live Map Bridge
+id=PZLiveMapBridge
+description=Publishes the local player's coordinates to the PZ Live Map desktop companion. Does not reveal other players or unexplored map data.
+author=serofix
+version=1.0.0

@@ -1,0 +1,29 @@
+# Build output
+build/
+build-*/
+release/
+**/bin/
+**/obj/
+
+# Visual Studio and .NET
+.vs/
+*.user
+*.suo
+*.cache
+*.nupkg
+
+# Native compiler intermediates
+*.obj
+*.lib
+*.exp
+*.ilk
+
+# Runtime and user data
+PZLiveMap_Player.json
+PZLiveMap_Command.json
+markers.json
+waypoint.json
+
+# OS files
+Thumbs.db
+Desktop.ini
